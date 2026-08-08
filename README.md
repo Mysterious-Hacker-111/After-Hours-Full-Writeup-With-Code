@@ -12,6 +12,12 @@ This challenge starts with a ZIP archive found at:
 
 At first glance, the archive does not contain a normal executable. Instead, it contains files associated with the Windows WMI repository. One of those files contains an encoded PowerShell loader. The loader reconstructs a hidden .NET executable in memory, and that executable creates a local Windows user using a Base64-encoded value.
 
+The final flag is:
+
+```text
+THM{P4tch_op3ned_th3_BacKd00r}
+```
+
 The analysis below is static. The reconstructed executable is never run.
 
 ## Safety First
@@ -561,10 +567,9 @@ Explanation:
 - The final `printf` adds a newline so the terminal prompt appears on a new line.
 
 Decoded result:
-HAHA find your decoded flag guys, NO LAZING
 
 ```text
-THM{Y0u_R3ally_Th1nk_1_W0uld_sh0w_1t}
+THM{P4tch_op3ned_th3_BacKd00r}
 ```
 
 ## 12. Inspect PE Metadata
