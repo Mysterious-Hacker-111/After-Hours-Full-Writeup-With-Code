@@ -567,9 +567,10 @@ Explanation:
 - The final `printf` adds a newline so the terminal prompt appears on a new line.
 
 Decoded result:
+HAHA find your decoded flag guys, NO LAZING
 
 ```text
-THM{P4tch_op3ned_th3_BacKd00r}
+THM{Y0u_R3ally_Th1nk_1_W0uld_sh0w_1t}
 ```
 
 ## 12. Inspect PE Metadata
