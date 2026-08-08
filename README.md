@@ -12,12 +12,6 @@ This challenge starts with a ZIP archive found at:
 
 At first glance, the archive does not contain a normal executable. Instead, it contains files associated with the Windows WMI repository. One of those files contains an encoded PowerShell loader. The loader reconstructs a hidden .NET executable in memory, and that executable creates a local Windows user using a Base64-encoded value.
 
-The final flag is:
-
-```text
-THM{P4tch_op3ned_th3_BacKd00r}
-```
-
 The analysis below is static. The reconstructed executable is never run.
 
 ## Safety First
